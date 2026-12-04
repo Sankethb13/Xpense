@@ -1,0 +1,295 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8B0000000000000000000001 /* XpenseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A0000000000000000000001 /* XpenseApp.swift */; };
+		8B0000000000000000000002 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A0000000000000000000002 /* RootView.swift */; };
+		8B0000000000000000000003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A0000000000000000000003 /* Models.swift */; };
+		8B0000000000000000000004 /* Glass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A0000000000000000000004 /* Glass.swift */; };
+		8B0000000000000000000005 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A0000000000000000000005 /* KeychainStore.swift */; };
+		8B0000000000000000000006 /* CryptoBox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A0000000000000000000006 /* CryptoBox.swift */; };
+		8B0000000000000000000007 /* FaceIDService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A0000000000000000000007 /* FaceIDService.swift */; };
+		8B0000000000000000000008 /* SetupFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A0000000000000000000008 /* SetupFlow.swift */; };
+		8B0000000000000000000009 /* LockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A0000000000000000000009 /* LockView.swift */; };
+		8B000000000000000000000A /* TabRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000000000000000000000A /* TabRootView.swift */; };
+		8B000000000000000000000B /* MonthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000000000000000000000B /* MonthView.swift */; };
+		8B000000000000000000000C /* QuickAddSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000000000000000000000C /* QuickAddSheet.swift */; };
+		8B000000000000000000000D /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000000000000000000000D /* DashboardView.swift */; };
+		8B000000000000000000000E /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000000000000000000000E /* ProjectsView.swift */; };
+		8B000000000000000000000F /* StatementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000000000000000000000F /* StatementView.swift */; };
+		8B0000000000000000000010 /* PDFRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A0000000000000000000010 /* PDFRenderer.swift */; };
+		8B0000000000000000000011 /* Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A0000000000000000000011 /* Utils.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8A0000000000000000000100 /* Xpense.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Xpense.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A0000000000000000000001 /* XpenseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XpenseApp.swift; sourceTree = "<group>"; };
+		8A0000000000000000000002 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		8A0000000000000000000003 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Models.swift; sourceTree = "<group>"; };
+		8A0000000000000000000004 /* Glass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme/Glass.swift; sourceTree = "<group>"; };
+		8A0000000000000000000005 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Security/KeychainStore.swift; sourceTree = "<group>"; };
+		8A0000000000000000000006 /* CryptoBox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Security/CryptoBox.swift; sourceTree = "<group>"; };
+		8A0000000000000000000007 /* FaceIDService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Security/FaceIDService.swift; sourceTree = "<group>"; };
+		8A0000000000000000000008 /* SetupFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Screens/Setup/SetupFlow.swift"; sourceTree = "<group>"; };
+		8A0000000000000000000009 /* LockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Screens/Lock/LockView.swift"; sourceTree = "<group>"; };
+		8A000000000000000000000A /* TabRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Screens/TabRootView.swift"; sourceTree = "<group>"; };
+		8A000000000000000000000B /* MonthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Screens/Month/MonthView.swift"; sourceTree = "<group>"; };
+		8A000000000000000000000C /* QuickAddSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Screens/Month/QuickAddSheet.swift"; sourceTree = "<group>"; };
+		8A000000000000000000000D /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Screens/Dashboard/DashboardView.swift"; sourceTree = "<group>"; };
+		8A000000000000000000000E /* ProjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Screens/Projects/ProjectsView.swift"; sourceTree = "<group>"; };
+		8A000000000000000000000F /* StatementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Screens/Statement/StatementView.swift"; sourceTree = "<group>"; };
+		8A0000000000000000000010 /* PDFRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Support/PDFRenderer.swift"; sourceTree = "<group>"; };
+		8A0000000000000000000011 /* Utils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Support/Utils.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		8C0000000000000000000001 /* root */ = {
+			isa = PBXGroup;
+			children = (
+				8C0000000000000000000002 /* Xpense */,
+				8C0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8C0000000000000000000002 /* Xpense */ = {
+			isa = PBXGroup;
+			children = (
+				8A0000000000000000000001 /* XpenseApp.swift */,
+				8A0000000000000000000002 /* RootView.swift */,
+				8A0000000000000000000003 /* Models.swift */,
+				8A0000000000000000000004 /* Glass.swift */,
+				8A0000000000000000000005 /* KeychainStore.swift */,
+				8A0000000000000000000006 /* CryptoBox.swift */,
+				8A0000000000000000000007 /* FaceIDService.swift */,
+				8A0000000000000000000008 /* SetupFlow.swift */,
+				8A0000000000000000000009 /* LockView.swift */,
+				8A000000000000000000000A /* TabRootView.swift */,
+				8A000000000000000000000B /* MonthView.swift */,
+				8A000000000000000000000C /* QuickAddSheet.swift */,
+				8A000000000000000000000D /* DashboardView.swift */,
+				8A000000000000000000000E /* ProjectsView.swift */,
+				8A000000000000000000000F /* StatementView.swift */,
+				8A0000000000000000000010 /* PDFRenderer.swift */,
+				8A0000000000000000000011 /* Utils.swift */,
+			);
+			path = Xpense;
+			sourceTree = "<group>";
+		};
+		8C0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8A0000000000000000000100 /* Xpense.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8C0000000000000000000005 /* Xpense */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C0000000000000000000009 /* Build configuration list for PBXNativeTarget "Xpense" */;
+			buildPhases = (
+				8C0000000000000000000006 /* Sources */,
+				8C0000000000000000000007 /* Frameworks */,
+				8C0000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Xpense;
+			productName = Xpense;
+			productReference = 8A0000000000000000000100 /* Xpense.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8C0000000000000000000004 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 8C000000000000000000000A /* Build configuration list for PBXProject "Xpense" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8C0000000000000000000001;
+			productRefGroup = 8C0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8C0000000000000000000005 /* Xpense */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8C0000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B0000000000000000000001 /* XpenseApp.swift in Sources */,
+				8B0000000000000000000002 /* RootView.swift in Sources */,
+				8B0000000000000000000003 /* Models.swift in Sources */,
+				8B0000000000000000000004 /* Glass.swift in Sources */,
+				8B0000000000000000000005 /* KeychainStore.swift in Sources */,
+				8B0000000000000000000006 /* CryptoBox.swift in Sources */,
+				8B0000000000000000000007 /* FaceIDService.swift in Sources */,
+				8B0000000000000000000008 /* SetupFlow.swift in Sources */,
+				8B0000000000000000000009 /* LockView.swift in Sources */,
+				8B000000000000000000000A /* TabRootView.swift in Sources */,
+				8B000000000000000000000B /* MonthView.swift in Sources */,
+				8B000000000000000000000C /* QuickAddSheet.swift in Sources */,
+				8B000000000000000000000D /* DashboardView.swift in Sources */,
+				8B000000000000000000000E /* ProjectsView.swift in Sources */,
+				8B000000000000000000000F /* StatementView.swift in Sources */,
+				8B0000000000000000000010 /* PDFRenderer.swift in Sources */,
+				8B0000000000000000000011 /* Utils.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8C0000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8C0000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8C000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		8C000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8C000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Xpense;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Xpense uses Face ID to unlock your encrypted on-device data.";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sanketh.xpense;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8C000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Xpense;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Xpense uses Face ID to unlock your encrypted on-device data.";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sanketh.xpense;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8C0000000000000000000009 /* Build configuration list for PBXNativeTarget "Xpense" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C000000000000000000000D /* Debug */,
+				8C000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8C000000000000000000000A /* Build configuration list for PBXProject "Xpense" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C000000000000000000000B /* Debug */,
+				8C000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8C0000000000000000000004 /* Project object */;
+}
